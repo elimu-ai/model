@@ -17,7 +17,7 @@ public class SpacedRepetitionHelper {
      * @param assessmentEventGsons assessments in descending order, with the most recent event first
      * @return A value in the range [0.0, 1.0]
      */
-    public float getRecallProbability(List<AssessmentEventGson> assessmentEventGsons) {
+    public static float getRecallProbability(List<AssessmentEventGson> assessmentEventGsons) {
         int numberOfCorrectInSequence = 0;
 
         for (AssessmentEventGson assessmentEventGson : assessmentEventGsons) {
