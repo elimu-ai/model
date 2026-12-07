@@ -6,7 +6,7 @@ import lombok.Data;
 import lombok.EqualsAndHashCode;
 
 /**
- * Based on https://github.com/elimu-ai/webapp/blob/2cc87f2150643b77f0a9cd2f2780f73176163a4d/src/main/java/ai/elimu/entity/content/multimedia/Image.java#L4
+ * Based on https://github.com/elimu-ai/webapp/blob/main/src/main/java/ai/elimu/entity/content/multimedia/Image.java
  */
 @Data
 @EqualsAndHashCode(callSuper = true)
