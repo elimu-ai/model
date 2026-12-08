@@ -16,6 +16,8 @@ public class NumeracyAssessmentEventGson extends AssessmentEventGson {
 
   private NumeracySkill numeracySkill;
 
+  private List<Integer> numberValues;
+
   /**
    * The sequence of content IDs. E.g. {@code [22]} for representing one Number Word, and {@code [22,26,19]} for
    * representing three Number Words.
