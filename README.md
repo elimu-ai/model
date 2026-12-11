@@ -33,7 +33,9 @@ To perform a release, follow these steps:
 
 ### Write release notes 🗒️
 
-If the PR that you merged contains _breaking changes_, go to https://github.com/elimu-ai/model/tags and press "Create release." Then write instructions on how to handle the breaking changes.
+The "Maven Release" workflow creates a [GitHub release](https://github.com/elimu-ai/model/releases) for each new tag, listing its code changes.
+
+If the PR that you merged contains _breaking changes_, edit that release and add instructions on how to handle the breaking changes.
 
 ## Usage
 
