@@ -22,6 +22,8 @@ public class VideoGson extends ContentGson {
 
   private String fileUrl;
 
+  private String subtitles;
+
   private Integer fileSize;
 
   private ImageGson posterImage;
