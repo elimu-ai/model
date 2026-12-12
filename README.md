@@ -24,7 +24,7 @@ To perform a release, follow these steps:
 
 1. Merge your PR into the `main` branch
 1. Wait for the ["Maven Release"](https://github.com/elimu-ai/model/actions/workflows/maven-release.yml) workflow to complete
-1. Ensure that the new release version appears at https://jitpack.io/#ai.elimu/model with "Status: ok"
+1. The workflow automatically requests the new artifact from JitPack to trigger the build
 
 > [!IMPORTANT]
 > After you publish a new release, remember to also bump the version in the Webapp repo and all Android app repos that depend on the `utils` library:
