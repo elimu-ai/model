@@ -1,0 +1,14 @@
+name: Trigger JitPack
+on:
+  release:
+    types: [published]
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger JitPack build
+        run: |
+          TAG=${{ github.event.release.tag_name }}
+          sleep 30
+          curl -s -m 60 -f "https://jitpack.io/ai/elimu/model/${TAG}/model-${TAG}.pom" \
+            || curl -s -m 60 "https://jitpack.io/ai/elimu/model/${TAG}/" || true
