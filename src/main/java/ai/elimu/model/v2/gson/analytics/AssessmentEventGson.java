@@ -30,6 +30,14 @@ public abstract class AssessmentEventGson extends BaseEntityGson {
   private String packageName;
 
   /**
+   * The {@code versionCode} of the app (see {@link #packageName}) that reported the event.
+   * E.g. {@code 1002003}.
+   *
+   * See https://developer.android.com/reference/android/content/pm/PackageInfo#versionCode
+   */
+  private Integer versionCode;
+
+  /**
    * A value in the range [0.0, 1.0].
    */
   private Float masteryScore;

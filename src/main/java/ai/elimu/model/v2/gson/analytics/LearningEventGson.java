@@ -19,6 +19,14 @@ public abstract class LearningEventGson extends BaseEntityGson {
   private String packageName;
 
   /**
+   * The {@code versionCode} of the app (see {@link #packageName}) that reported the event.
+   * E.g. {@code 1002003}.
+   *
+   * See https://developer.android.com/reference/android/content/pm/PackageInfo#versionCode
+   */
+  private Integer versionCode;
+
+  /**
    * Any additional data should be stored in the format of a JSON object.
    * 
    * Example:
