@@ -35,7 +35,7 @@ public abstract class AssessmentEventGson extends BaseEntityGson {
    *
    * See https://developer.android.com/reference/android/content/pm/PackageInfo#versionCode
    */
-  private Integer versionCode;
+  private Integer packageVersion;
 
   /**
    * A value in the range [0.0, 1.0].
