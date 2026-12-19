@@ -28,6 +28,8 @@ public class VideoGson extends ContentGson {
 
   private ImageGson posterImage;
 
+  private Set<NumberGson> numbers;
+
   private Set<WordGson> words;
 
   private Set<LiteracySkill> literacySkills;
