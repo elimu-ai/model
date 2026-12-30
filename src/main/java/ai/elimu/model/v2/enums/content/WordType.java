@@ -8,5 +8,6 @@ public enum WordType {
     NUMBER,
     PREPOSITION,
     PRONOUN,
-    VERB
+    VERB,
+    CONJUNCTION
 }
